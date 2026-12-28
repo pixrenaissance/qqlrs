@@ -1,5 +1,7 @@
 # qqlrs
 
+> **This fork renders about two times faster with identical pixels.** What changed and how it was checked: [FASTER.md](FASTER.md).
+
 Alternative renderer for [QQL][] artwork.
 
 This is a from-scratch re-implementation of the QQL algorithm, ported fairly
